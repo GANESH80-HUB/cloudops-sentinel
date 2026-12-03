@@ -99,3 +99,22 @@ B.Tech – Computer Science and Artificial Intelligence
 ##  Project Outcome
 
 CloudOps Sentinel demonstrates an event-driven AWS monitoring and incident-processing pipeline using EC2, CloudWatch, SNS, Lambda, IAM, and Systems Manager.
+
+## Project Screenshots
+
+## 📸 Project Screenshots
+
+### EC2 Instance
+![EC2 Instance](<Project screenshots/Screenshot 2026-12-03 183412.png>)
+
+### CloudWatch Dashboard
+![CloudWatch Dashboard](<Project screenshots/Screenshot 2026-12-03 183515.png>)
+
+### CloudWatch Alarm
+![CloudWatch Alarm](<Project screenshots/Screenshot 2026-12-03 184642.png>)
+
+### SNS Notification
+![SNS Notification](<Project screenshots/Screenshot 2026-12-03 184730.png>)
+
+### Lambda Incident Logs
+![Lambda Logs](<Project screenshots/Screenshot 2026-12-03 184754.png>)
