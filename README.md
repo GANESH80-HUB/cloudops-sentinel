@@ -19,7 +19,7 @@ flowchart TD
     F --> G[CloudWatch Logs]
 ```
 
-## 🛠️ AWS Services Used
+##  AWS Services Used
 
 | AWS Service | Purpose |
 |---|---|
@@ -31,7 +31,7 @@ flowchart TD
 | AWS Lambda | Processes incident events |
 | CloudWatch Logs | Stores incident-processing records |
 
-## ⚙️ Configuration
+##  Configuration
 
 | Setting | Value |
 |---|---|
